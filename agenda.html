@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda de Eventos</title>
+  <link rel="stylesheet" href="agenda.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Agenda de Eventos</h1>
+      <p>Gestiona tus eventos de manera profesional</p>
+    </header>
+
+    <main class="main-content">
+      <section class="form-section">
+        <div class="card">
+          <h2 id="form-title">Nuevo Evento</h2>
+          <form id="event-form">
+            <div class="form-group">
+              <label for="titulo">Título *</label>
+              <input type="text" id="titulo" required>
+            </div>
+            <div class="form-group">
+              <label for="fecha">Fecha *</label>
+              <input type="date" id="fecha" required>
+            </div>
+            <div class="form-group">
+              <label for="descripcion">Descripción</label>
+              <textarea id="descripcion" rows="4"></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" id="submit-btn">Guardar Evento</button>
+              <button type="button" id="cancel-btn" class="btn-secondary">Cancelar</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="filters-section">
+        <div class="card">
+          <h2>Filtros</h2>
+          <div class="filter-group">
+            <div class="form-group">
+              <label for="fecha-desde">Desde</label>
+              <input type="date" id="fecha-desde">
+            </div>
+            <div class="form-group">
+              <label for="fecha-hasta">Hasta</label>
+              <input type="date" id="fecha-hasta">
+            </div>
+            <button type="button" id="filter-btn">Aplicar Filtro</button>
+            <button type="button" id="clear-filter-btn" class="btn-secondary">Limpiar</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="events-section">
+        <div class="card">
+          <div class="events-header">
+            <h2>Eventos</h2>
+            <button type="button" id="print-btn" class="btn-primary">Exportar a PDF</button>
+          </div>
+          <div id="events-list" class="events-list">
+            <!-- Eventos se cargan dinámicamente aquí -->
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="agenda.js"></script>
+</body>
+</html>
